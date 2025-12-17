@@ -1,2 +1,1 @@
-# Java-programs
-My java programs for practice 
+c program for practice 
